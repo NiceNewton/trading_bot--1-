@@ -1,0 +1,27 @@
+
+bot:
+  mode: paper          # Options: backtest, paper, live, loop
+  strategy: moving_average
+  symbol: BTCUSDT
+  exchange: binance    # Options: binance, alpaca
+  interval: 1h
+  data_limit: 100
+
+strategy:
+  short_window: 20
+  long_window: 50
+
+risk:
+  max_position_size: 0.3
+  stop_loss_pct: 0.05
+
+telegram:
+  enabled: true
+  admin_id: 123456789
+  token_env: TELEGRAM_BOT_TOKEN
+
+logging:
+  level: INFO
+  log_to_file: true
+  file_name: trading_bot.log
+

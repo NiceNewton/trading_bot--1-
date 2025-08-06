@@ -1,0 +1,6 @@
+pandas
+requests
+python-dotenv
+python-telegram-bot==20.8
+streamlit
+numpy
