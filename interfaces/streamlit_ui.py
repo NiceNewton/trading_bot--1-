@@ -1,6 +1,9 @@
 # interfaces/streamlit_ui.py
 import streamlit as st
 import pandas as pd
+import sys
+import os
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 from core.metrics import MetricsTracker
 from connectors.binance import BinanceConnector
 from strategies.moving_average import MovingAverageStrategy
